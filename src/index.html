@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SRV 125 Garage · 3D teardown</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><b>SRV&nbsp;125</b><span data-i18n="app.brand"></span></div>
+  <button id="lang" type="button" data-i18n="app.langButton" data-i18n-label="app.langLabel"></button>
+</header>
+
+<main>
+  <section id="v-garage">
+    <aside id="left">
+      <label class="search"><span class="sr" data-i18n="garage.search"></span><input id="q" type="search" data-i18n-placeholder="garage.searchPh" autocomplete="off"></label>
+      <ul id="results" hidden></ul>
+      <div id="systems"></div>
+    </aside>
+    <div id="stage">
+      <canvas id="c" data-i18n-label="garage.canvas"></canvas>
+      <div id="loading" data-i18n="garage.loading"></div>
+      <div id="tag" hidden></div>
+      <div id="views">
+        <button data-cam="persp" data-i18n="garage.persp"></button><button data-cam="right" data-i18n="garage.right"></button><button data-cam="left" data-i18n="garage.left"></button><button data-cam="front" data-i18n="garage.front"></button><button data-cam="top" data-i18n="garage.top"></button>
+      </div>
+      <div id="controls">
+        <label for="explode" data-i18n="garage.explode"></label>
+        <input id="explode" type="range" min="0" max="100" value="0">
+        <button id="xray" type="button" aria-pressed="false" data-i18n="garage.xray"></button>
+        <button id="screws" type="button" aria-pressed="false" data-i18n="garage.screws"></button>
+        <button id="reset" type="button" data-i18n="garage.reset"></button>
+      </div>
+    </div>
+    <aside id="info" aria-live="polite"></aside>
+  </section>
+</main>
+<script src="en.js"></script>
+<script src="es.js"></script>
+<script src="bike.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
